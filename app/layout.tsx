@@ -4,11 +4,11 @@ import "./globals.css";
 export const metadata: Metadata = {
   title: "Mostra Tech Design · CESAR School · 2026.2",
   description:
-    "Encontre onde cada disciplina está exposta na Mostra Tech Design 2026.2, dia 22 de junho, na CESAR School.",
+    "Encontre onde cada disciplina está exposta na Mostra Tech Design 2026.2, dia 12 de junho, na CESAR School.",
   openGraph: {
     title: "Mostra Tech Design 2026.2 · CESAR School",
     description:
-      "Confira onde cada disciplina está exposta na Mostra Tech Design. Dia 22 de junho, das 13h às 17h, nos prédios Brum e Tiradentes.",
+      "Confira onde cada disciplina está exposta na Mostra Tech Design. Dia 12 de junho, das 13h às 17h, nos prédios Brum e Tiradentes.",
     url: "https://mostra-tech-design.vercel.app/",
     siteName: "Mostra Tech Design",
     locale: "pt_BR",
@@ -26,7 +26,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Mostra Tech Design 2026.2 · CESAR School",
     description:
-      "Confira onde cada disciplina está exposta na Mostra Tech Design. Dia 22 de junho, das 13h às 17h.",
+      "Confira onde cada disciplina está exposta na Mostra Tech Design. Dia 12 de junho, das 13h às 17h.",
     images: [
       "https://d335luupugsy2.cloudfront.net/cms/files/101189/1747079799/$8jwfnlweh5p",
     ],

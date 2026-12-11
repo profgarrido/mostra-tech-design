@@ -30,6 +30,6 @@ export const programacao: AtividadeProgramacao[] = [
     titulo: "Premiação Mostra TechDesign",
     descricao:
       "O momento mais esperado chegou! Reunimos a comunidade CESAR para celebrar os grupos que mais se destacaram em cada disciplina nesta edição da Mostra TechDesign. Venha torcer, aplaudir e reconhecer o talento e a dedicação dos nossos estudantes.",
-    local: "Palco Brum e Tiradentes",
+    local: "Palco Brum",
   },
 ];
