@@ -2,13 +2,13 @@ import type { Metadata } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "Mostra Tech Design · CESAR School · 2026.1",
+  title: "Mostra Tech Design · CESAR School · 2026.2",
   description:
-    "Encontre onde cada disciplina está exposta na Mostra Tech Design 2026.1, dia 20 de junho, na CESAR School.",
+    "Encontre onde cada disciplina está exposta na Mostra Tech Design 2026.2, dia 22 de junho, na CESAR School.",
   openGraph: {
-    title: "Mostra Tech Design 2026.1 · CESAR School",
+    title: "Mostra Tech Design 2026.2 · CESAR School",
     description:
-      "Confira onde cada disciplina está exposta na Mostra Tech Design. Dia 20 de junho, das 13h às 17h, nos prédios Brum e Tiradentes.",
+      "Confira onde cada disciplina está exposta na Mostra Tech Design. Dia 22 de junho, das 13h às 17h, nos prédios Brum e Tiradentes.",
     url: "https://mostra-tech-design.vercel.app/",
     siteName: "Mostra Tech Design",
     locale: "pt_BR",
@@ -18,15 +18,15 @@ export const metadata: Metadata = {
         url: "https://d335luupugsy2.cloudfront.net/cms/files/101189/1747079799/$8jwfnlweh5p",
         width: 1200,
         height: 630,
-        alt: "Mostra Tech Design 2026.1 · CESAR School",
+        alt: "Mostra Tech Design 2026.2 · CESAR School",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Mostra Tech Design 2026.1 · CESAR School",
+    title: "Mostra Tech Design 2026.2 · CESAR School",
     description:
-      "Confira onde cada disciplina está exposta na Mostra Tech Design. Dia 20 de junho, das 13h às 17h.",
+      "Confira onde cada disciplina está exposta na Mostra Tech Design. Dia 22 de junho, das 13h às 17h.",
     images: [
       "https://d335luupugsy2.cloudfront.net/cms/files/101189/1747079799/$8jwfnlweh5p",
     ],

@@ -8,7 +8,7 @@ export default function Programacao() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6">
         <div className="mb-12">
           <p className="text-[#FF6002] text-sm font-bold uppercase tracking-widest mb-2">
-            20 de junho · 13h às 17h
+            22 de junho · 13h às 17h
           </p>
           <h2 className="text-3xl sm:text-4xl font-black text-white">
             Programação

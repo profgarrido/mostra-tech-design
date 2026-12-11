@@ -23,7 +23,7 @@ export default function Hero() {
           <div className="inline-flex items-center gap-2 bg-[#FF6002]/15 border border-[#FF6002]/30 rounded-full px-4 py-1.5 mb-6">
             <span className="w-2 h-2 rounded-full bg-[#FF6002] animate-pulse" />
             <span className="text-[#FF6002] text-sm font-medium tracking-widest uppercase">
-              CESAR School · 2026.1 · 20 de junho
+              CESAR School · 2026.2 · 22 de junho
             </span>
           </div>
 

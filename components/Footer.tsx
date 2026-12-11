@@ -14,7 +14,7 @@ export default function Footer() {
             <div className="w-px h-6 bg-white/20" />
             <div>
               <p className="text-white font-bold text-sm">Mostra Tech Design</p>
-              <p className="text-white/40 text-xs">2026.1</p>
+              <p className="text-white/40 text-xs">2026.2</p>
             </div>
           </div>
 
