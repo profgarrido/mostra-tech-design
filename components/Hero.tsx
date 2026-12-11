@@ -357,15 +357,15 @@ export default function Hero() {
       </svg>
 
       {/* Conteúdo principal */}
-      <div className="relative z-10 w-full max-w-7xl mx-auto px-6 sm:px-10 lg:px-12 pt-16 pb-24 lg:py-28">
+      <div className="relative z-10 w-full max-w-7xl mx-auto px-6 sm:px-10 lg:px-12 pt-0 pb-12 lg:pt-8 lg:pb-16">
 
-        <div className="grid grid-cols-1 lg:grid-cols-[1.15fr_0.85fr] items-center gap-12 lg:gap-8">
+        <div className="grid grid-cols-1 lg:grid-cols-[1.15fr_0.85fr] items-center gap-8 lg:gap-6">
 
           {/* Coluna de conteúdo */}
           <div className="relative z-10">
 
             {/* Identificação institucional */}
-            <div className="inline-flex items-center gap-2.5 px-4 py-2 rounded-full border border-[#FF6002]/30 bg-[#FF6002]/10 mb-8">
+            <div className="inline-flex items-center gap-2.5 px-4 py-2 rounded-full border border-[#FF6002]/30 bg-[#FF6002]/10 mb-4">
 
               <span className="relative flex h-2 w-2">
                 <span className="absolute inline-flex h-full w-full rounded-full bg-[#FF6002] opacity-60 motion-safe:animate-ping" />
@@ -398,14 +398,14 @@ export default function Hero() {
                 </span>
               </span>
 
-              <span className="block text-[#FF6002] font-medium text-3xl sm:text-4xl tracking-wide mt-2">
+              <span className="block text-[#FF6002] font-medium text-3xl sm:text-4xl tracking-wide mt-1">
                 2026.2
               </span>
 
             </h1>
 
             {/* Descrição */}
-            <div className="max-w-xl mt-8 space-y-3">
+            <div className="max-w-xl mt-5 space-y-2">
 
               <p className="text-white/90 text-base sm:text-lg leading-relaxed">
                 Conheça os projetos desenvolvidos pelos
@@ -424,7 +424,7 @@ export default function Hero() {
             </div>
 
             {/* Informações do evento */}
-            <div className="flex flex-wrap items-center gap-x-5 gap-y-3 mt-7 mb-9 text-sm font-medium text-[#FBFAE6]">
+            <div className="flex flex-wrap items-center gap-x-5 gap-y-2 mt-5 mb-5 text-sm font-medium text-[#FBFAE6]">
 
               <div className="flex items-center gap-2">
 
@@ -514,7 +514,7 @@ export default function Hero() {
 
               <a
                 href="#exposicoes"
-                className="group inline-flex items-center justify-center gap-3 bg-[#FF6002] hover:bg-[#FF8539] text-[#202020] font-bold px-7 py-4 rounded-full text-sm sm:text-base transition-all duration-200 motion-safe:hover:-translate-y-1 active:scale-95 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#FFAD00]"
+                className="group inline-flex items-center justify-center gap-3 bg-[#FF6002] hover:bg-[#FF8539] text-[#202020] font-bold px-7 py-3 rounded-full text-sm sm:text-base transition-all duration-200 motion-safe:hover:-translate-y-1 active:scale-95 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#FFAD00]"
               >
                 Ver exposições
 
@@ -536,7 +536,7 @@ export default function Hero() {
 
               <a
                 href="#programacao"
-                className="inline-flex items-center justify-center gap-2 border border-[#FBFAE6]/30 hover:border-[#FFAD00] hover:text-[#FFAD00] text-[#FBFAE6] font-semibold px-7 py-4 rounded-full text-sm sm:text-base transition-all duration-200 hover:bg-white/5 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#FFAD00]"
+                className="inline-flex items-center justify-center gap-2 border border-[#FBFAE6]/30 hover:border-[#FFAD00] hover:text-[#FFAD00] text-[#FBFAE6] font-semibold px-7 py-3 rounded-full text-sm sm:text-base transition-all duration-200 hover:bg-white/5 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#FFAD00]"
               >
                 Programação do evento
               </a>
