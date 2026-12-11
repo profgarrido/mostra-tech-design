@@ -7,7 +7,7 @@ export const exposicoes: TrabalhoExposto[] = [
     professor: "Maira Farias de Andrade Lira",
     periodo: "3º período",
     curso: "CC",
-    sala: "106",
+    sala: "107",
     predio: "Brum",
   },
   {
@@ -70,7 +70,7 @@ export const exposicoes: TrabalhoExposto[] = [
     professor: "Erick Simões de Matos",
     periodo: "1º período",
     curso: "CC, Design",
-    sala: "107",
+    sala: "106",
     predio: "Brum",
   },
   {
@@ -88,7 +88,7 @@ export const exposicoes: TrabalhoExposto[] = [
     professor: "Lucas Rodolfo Celestino de Farias",
     periodo: "2º período",
     curso: "ADS",
-    sala: "106",
+    sala: "107",
     predio: "Brum",
   },
   {
